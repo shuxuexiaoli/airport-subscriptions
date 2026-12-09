@@ -11,18 +11,18 @@
 | 仓库 | 星数 | 更新节奏 | 说明 | 最近提交 | 状态 |
 | --- | --- | --- | --- | --- | --- |
 <!-- UPSTREAM-TABLE:START -->
-| [Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers) | ★20209 | 约 6 小时 | 免费订阅地址与节点合集，Clash / SS / V2Ray / Trojan | 2026-12-08 | 更新中 |
-| [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ★9618 | 持续更新 | 自动获取免费机场订阅链接：Clash / V2Ray / Trojan / SSR / SS | 2026-12-08 | 更新中 |
-| [awesome-vpn/awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) | ★7096 | 每日 | 免费代理节点聚合：vmess / vless / trojan / ss | 2026-12-07 | 更新中 |
-| [free18/v2ray](https://github.com/free18/v2ray) | ★6084 | 每日 | 每日分享免费节点、免费机场，含 Quantumult X 订阅 | 2026-12-08 | 更新中 |
-| [VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy](https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy) | ★5842 | 频繁 | Clash 与 V2Ray 免费订阅链接精选 | 2026-12-07 | 更新中 |
-| [ripaojiedian/freenode](https://github.com/ripaojiedian/freenode) | ★2425 | 频繁 | 免费订阅 / 节点合集：ss / ssr / vmess / vless / trojan | 2026-12-08 | 更新中 |
-| [snakem982/proxypool](https://github.com/snakem982/proxypool) | ★2322 | 每日 | 免费节点池，Clash / V2Ray 订阅 | 2026-12-08 | 更新中 |
+| [Pawdroid/Free-servers](https://github.com/Pawdroid/Free-servers) | ★20219 | 约 6 小时 | 免费订阅地址与节点合集，Clash / SS / V2Ray / Trojan | 2026-12-09 | 更新中 |
+| [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) | ★9626 | 持续更新 | 自动获取免费机场订阅链接：Clash / V2Ray / Trojan / SSR / SS | 2026-12-09 | 更新中 |
+| [awesome-vpn/awesome-vpn](https://github.com/awesome-vpn/awesome-vpn) | ★7102 | 每日 | 免费代理节点聚合：vmess / vless / trojan / ss | 2026-12-08 | 更新中 |
+| [free18/v2ray](https://github.com/free18/v2ray) | ★6090 | 每日 | 每日分享免费节点、免费机场，含 Quantumult X 订阅 | 2026-12-09 | 更新中 |
+| [VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy](https://github.com/VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy) | ★5844 | 频繁 | Clash 与 V2Ray 免费订阅链接精选 | 2026-12-09 | 更新中 |
+| [ripaojiedian/freenode](https://github.com/ripaojiedian/freenode) | ★2426 | 频繁 | 免费订阅 / 节点合集：ss / ssr / vmess / vless / trojan | 2026-12-09 | 更新中 |
+| [snakem982/proxypool](https://github.com/snakem982/proxypool) | ★2324 | 每日 | 免费节点池，Clash / V2Ray 订阅 | 2026-12-09 | 更新中 |
 | [abshare/abshare.github.io](https://github.com/abshare/abshare.github.io) | ★1145 | 自动更新 | Allblue 免费节点，流量用完自动换新订阅，支持 Clash / v2rayN / 小火箭 | 2026-12-08 | 更新中 |
-| [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | ★496 | 每小时 | 自动更新的免费节点订阅，支持 Clash / Mihomo / V2Ray / Trojan / Shadowrocket | 2026-12-08 | 更新中 |
+| [zhuhaiuk/free-nodes](https://github.com/zhuhaiuk/free-nodes) | ★497 | 每小时 | 自动更新的免费节点订阅，支持 Clash / Mihomo / V2Ray / Trojan / Shadowrocket | 2026-12-09 | 更新中 |
 <!-- UPSTREAM-TABLE:END -->
 
-星数与更新状态核实于 2026-12-08（由自动化每日更新）。
+星数与更新状态核实于 2026-12-09（由自动化每日更新）。
 
 ## 已剔除（停更）
 
